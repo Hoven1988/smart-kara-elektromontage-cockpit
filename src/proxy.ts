@@ -3,7 +3,7 @@ import { SESSION_COOKIE, homePathForRole, verifySessionToken } from "@/lib/auth"
 
 // /api/cron/reminders wird von Vercels Cron-Scheduler ohne Session-Cookie
 // aufgerufen - die Route schützt sich selbst über CRON_SECRET.
-const PUBLIC_PATHS = ["/login", "/api/login", "/api/cron/reminders"];
+const PUBLIC_PATHS = ["/login", "/api/login", "/api/cron/reminders", "/api/debug-time"];
 
 export async function proxy(req: NextRequest) {
   const { pathname } = req.nextUrl;
