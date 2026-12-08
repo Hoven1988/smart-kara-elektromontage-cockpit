@@ -1,7 +1,4 @@
 {
-  "env": {
-    "TZ": "Europe/Berlin"
-  },
   "crons": [
     {
       "path": "/api/cron/reminders",
